@@ -1,0 +1,49 @@
+{
+  "name": "xrpl-intel-mcp",
+  "version": "0.1.0",
+  "description": "CLI + stdio MCP server for the ASM XRPL Intelligence Feed: free XRPL mainnet AMM pool preview, x402 seller-quality methodology, and live x402 price quotes. Read-only, no API key, no wallet, zero dependencies.",
+  "type": "module",
+  "bin": {
+    "xrpl-intel-mcp": "bin/xrpl-intel-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/smoke.js",
+    "start": "node bin/xrpl-intel-mcp.js --mcp"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "xrpl",
+    "xrp",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "x402",
+    "ai-agents",
+    "agentic-payments",
+    "defi",
+    "xrpl-amm",
+    "amm",
+    "rlusd",
+    "dex",
+    "crypto",
+    "cli"
+  ],
+  "author": "Hobie Cunningham",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hobie1Kenobi/xrpl-intel-mcp.git"
+  },
+  "homepage": "https://github.com/Hobie1Kenobi/xrpl-intel-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Hobie1Kenobi/xrpl-intel-mcp/issues"
+  }
+}
