@@ -1,5 +1,7 @@
 # xrpl-intel-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hobie1kenobi-xrpl-intel-mcp-b8d6b95a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hobie1kenobi-xrpl-intel-mcp-b8d6b95a)
+
 **Live XRPL mainnet market intelligence for developers and AI agents: AMM pool rankings, DEX depth and slippage, token issuer risk flags, and x402 seller quality scores.**
 
 `xrpl-intel-mcp` is a tiny, zero-dependency command-line tool and [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server for the [ASM XRPL Intelligence Feed](https://www.agentic-swarm-marketplace.com/xrpl-intel/) run by [Agentic Swarm Marketplace](https://www.agentic-swarm-marketplace.com).
